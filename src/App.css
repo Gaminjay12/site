@@ -1,0 +1,12 @@
+.window {
+  background-color: black;
+  width: fit-content;
+  height: auto;
+  position: absolute;
+}
+.header {
+  background-color: blue;
+  width: 100%;
+  height: 25px;
+  user-select: none;
+}
